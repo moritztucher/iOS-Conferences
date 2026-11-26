@@ -55,6 +55,7 @@ Spotted a missing conference, a wrong date, or a cancelled event? Any of these w
 | 4–6 Apr 2027 | [Deep Dish Swift 2027](https://deepdishswift.com) | Rosemont, Illinois, USA |
 | 10–12 May 2027 | [iOSKonf27](https://ioskonf.mk) | Skopje, North Macedonia |
 | 6–9 Sep 2027 | [iOSDevUK 2027](https://iosdevuk.com/) | Aberystwyth University, Aberystwyth, Wales, UK |
+| 15–17 Sep 2027 | [NSSpain 2027](https://2027.nsspain.com) | Logroño, Spain |
 | 29 Sep – 1 Oct 2027 | [swiftCon Berlin 2027](https://www.nextappcon.com/swiftcon) | Berlin, Germany |
 
 <!-- conferences:end -->
@@ -103,3 +104,9 @@ Conference and event names, brands, and content link to their respective organis
 The iOS developer community keeps putting on the most welcoming conferences in software. Most of them are run by volunteers. If you can attend one, do.
 
 A particular nod to [**twostraws/wwdc**](https://github.com/twostraws/wwdc) by Paul Hudson and contributors, the source of much of the WWDC-week event data.
+
+---
+
+<!-- last-checked:start -->
+_Last checked: 26 November 2026. The list is checked every week against conference sites, open issues and pull requests._
+<!-- last-checked:end -->
