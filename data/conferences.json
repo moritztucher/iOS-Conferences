@@ -6070,6 +6070,23 @@
     ]
   },
   {
+    "id": "lets-vision-2027",
+    "kind": "Conference",
+    "name": "LET'S VISION 2027",
+    "startDate": "2027-03-27",
+    "endDate": "2027-03-28",
+    "locationName": "Shanghai, China",
+    "mapQuery": "Caohejing Conference Center, Shanghai, China",
+    "summary": "Shanghai-based spatial computing and AI conference for Vision Pro, XR and Apple-platform developers and creators.",
+    "websiteURL": "https://letsvision.swiftgg.team",
+    "logoURL": "https://framerusercontent.com/images/djs5wcxx7xM76k9bupA6Tmfvc.png",
+    "tags": [
+      "visionos",
+      "ai",
+      "swift"
+    ]
+  },
+  {
     "id": "deep-dish-swift-2027",
     "kind": "Conference",
     "name": "Deep Dish Swift 2027",
