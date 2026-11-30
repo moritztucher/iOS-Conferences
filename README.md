@@ -58,6 +58,7 @@ Spotted a missing conference, a wrong date, or a cancelled event? Any of these w
 | 6–9 Sep 2027 | [iOSDevUK 2027](https://iosdevuk.com/) | Aberystwyth University, Aberystwyth, Wales, UK |
 | 15–17 Sep 2027 | [NSSpain 2027](https://2027.nsspain.com) | Logroño, Spain |
 | 29 Sep – 1 Oct 2027 | [swiftCon Berlin 2027](https://www.nextappcon.com/swiftcon) | Berlin, Germany |
+| 5–8 Oct 2027 | [MacSysAdmin 2027](https://www.macsysadmin.se) | Gothenburg, Sweden |
 
 <!-- conferences:end -->
 
@@ -109,5 +110,5 @@ A particular nod to [**twostraws/wwdc**](https://github.com/twostraws/wwdc) by P
 ---
 
 <!-- last-checked:start -->
-_Last checked: 26 November 2026. The list is checked every week against conference sites, open issues and pull requests._
+_Last checked: 30 November 2026. The list is checked every week against conference sites, open issues and pull requests._
 <!-- last-checked:end -->

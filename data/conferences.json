@@ -5746,6 +5746,26 @@
     ]
   },
   {
+    "id": "swift-barcelona-2026-12",
+    "kind": "Meetup",
+    "name": "Swift Barcelona — Swift Chats (December)",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "timeZone": "Europe/Madrid",
+    "locationName": "BierCab, Barcelona, Spain",
+    "mapQuery": "BierCab, Carrer de Muntaner 55, Barcelona, Spain",
+    "summary": "Informal evening where Barcelona's Swift developers talk about their current apps, App Store launches and getting visibility.",
+    "websiteURL": "https://www.meetup.com/swiftbarcelona/events/317452116/",
+    "logoURL": null,
+    "tags": [
+      "ios",
+      "swift",
+      "community"
+    ]
+  },
+  {
     "id": "nsmanchester-2026-12",
     "kind": "Event",
     "name": "NSManchester — December 2026",
@@ -5814,6 +5834,26 @@
     ]
   },
   {
+    "id": "melbourne-cocoaheads-end-of-year-2026",
+    "kind": "Meetup",
+    "name": "Melbourne CocoaHeads End of Year Celebration 2026",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-10",
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "timeZone": "Australia/Melbourne",
+    "locationName": "The Elephant & Wheelbarrow, Melbourne, Australia",
+    "mapQuery": "The Elephant & Wheelbarrow, 94-96 Bourke Street, Melbourne VIC, Australia",
+    "summary": "Year-end party of Melbourne CocoaHeads, held together with GDG Melbourne, with games, door prizes, food and drinks.",
+    "websiteURL": "https://www.meetup.com/melbourne-cocoaheads/events/317463949/",
+    "logoURL": null,
+    "tags": [
+      "ios",
+      "swift",
+      "community"
+    ]
+  },
+  {
     "id": "iphone-dev-sapporo-2026-12",
     "kind": "Meetup",
     "name": "iPhone Dev Sapporo — December 12, 2026",
@@ -5851,6 +5891,45 @@
     ]
   },
   {
+    "id": "mobile-romandie-beer-81-2026-12",
+    "kind": "Meetup",
+    "name": "Mobile Romandie Beer #81 — MRBFondue",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-15",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "timeZone": "Europe/Zurich",
+    "locationName": "Le Jardin d'Hiver, Crissier (Lausanne), Switzerland",
+    "mapQuery": "Chemin de Mongevon 25, 1023 Crissier, Switzerland",
+    "summary": "December fondue dinner of the Lausanne area's mobile developer community; everyone pays for their own meal.",
+    "websiteURL": "https://www.meetup.com/mobile-romandie-beer/events/317577825/",
+    "logoURL": null,
+    "tags": [
+      "ios",
+      "community"
+    ]
+  },
+  {
+    "id": "boulderos-meetup-2026-12",
+    "kind": "Meetup",
+    "name": "boulderOS Meetup — December 2026",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "timeZone": "America/Denver",
+    "locationName": "Barchetta Pizza, Boulder, Colorado, USA",
+    "mapQuery": "Barchetta Pizza, 1644 Walnut Street, Boulder, Colorado 80302",
+    "summary": "December edition of the monthly talk-free boulderOS social for Apple-platform developers, designers and friends.",
+    "websiteURL": "https://boulderos.com",
+    "logoURL": null,
+    "tags": [
+      "ios",
+      "swift",
+      "community"
+    ]
+  },
+  {
     "id": "sydney-cocoaheads-2026-12",
     "kind": "Event",
     "name": "Sydney CocoaHeads Monthly Meetup (December)",
@@ -5880,6 +5959,26 @@
     "tags": [
       "ios",
       "swift"
+    ]
+  },
+  {
+    "id": "crazy-thursday-shenzhen-2026-12",
+    "kind": "Meetup",
+    "name": "Crazy Thursday Meetup — AI & App Builder (December 2026)",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "startTime": "12:00",
+    "endTime": "18:00",
+    "timeZone": "Asia/Shanghai",
+    "locationName": "Shenzhen, China",
+    "mapQuery": "Qianhai Stone Park, Nanshan, Shenzhen, China",
+    "summary": "December edition of the Shenzhen AI and app-builder meetup for Apple-platform developers.",
+    "websiteURL": "https://luma.com/yd7vyh21",
+    "logoURL": null,
+    "tags": [
+      "ios",
+      "swift",
+      "ai"
     ]
   },
   {
@@ -5936,6 +6035,26 @@
     ]
   },
   {
+    "id": "cocoaheads-boston-2027-01",
+    "kind": "Meetup",
+    "name": "CocoaHeads Boston — January 2027 Meeting",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-14",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "timeZone": "America/New_York",
+    "locationName": "Online (CocoaHeads Boston)",
+    "mapQuery": "Boston, Massachusetts, USA",
+    "summary": "Boston CocoaHeads' monthly second-Thursday meeting for Apple-platform developers, held on Zoom.",
+    "websiteURL": "https://www.meetup.com/cocoaheads-boston/events/qwccbtykccbsb/",
+    "logoURL": null,
+    "tags": [
+      "ios",
+      "swift",
+      "community"
+    ]
+  },
+  {
     "id": "iosconf-sg-2027",
     "kind": "Conference",
     "name": "iOS Conf SG 2027",
@@ -5982,6 +6101,26 @@
     "tags": [
       "ios",
       "swift"
+    ]
+  },
+  {
+    "id": "cocoaheads-austria-vienna-2027-01",
+    "kind": "Meetup",
+    "name": "CocoaHeads Austria Meetup — Hosted by SPECS by Snap",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "timeZone": "Europe/Vienna",
+    "locationName": "LeopoldQuartier Office, Vienna, Austria",
+    "mapQuery": "Obere Donaustraße 23/29, 1020 Vienna, Austria",
+    "summary": "Vienna CocoaHeads evening with an English-language main talk on developing for augmented reality, plus food and drinks.",
+    "websiteURL": "https://www.meetup.com/cocoaheads-at/events/317297095/",
+    "logoURL": null,
+    "tags": [
+      "ios",
+      "swift",
+      "community"
     ]
   },
   {
@@ -6169,6 +6308,23 @@
       "swift",
       "ios",
       "ai"
+    ]
+  },
+  {
+    "id": "macsysadmin-2027",
+    "kind": "Conference",
+    "name": "MacSysAdmin 2027",
+    "startDate": "2027-10-05",
+    "endDate": "2027-10-08",
+    "locationName": "Gothenburg, Sweden",
+    "mapQuery": "Gothenburg, Sweden",
+    "summary": "Long-running European conference on Apple device management, deployment and security.",
+    "websiteURL": "https://www.macsysadmin.se",
+    "logoURL": null,
+    "tags": [
+      "macos",
+      "ios",
+      "apple"
     ]
   }
 ]
